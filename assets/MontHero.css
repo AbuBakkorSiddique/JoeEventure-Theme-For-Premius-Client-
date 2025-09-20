@@ -1,0 +1,91 @@
+.MontHero{
+max-weight:100vw;
+margin:0 auto;
+
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+min-height:30vh;
+padding:2vh 2vw;
+
+
+
+
+}
+
+.Mont_Hero_Heading{
+
+    width:100%;
+ 
+    padding-top:3vh;
+    padding-bottom:3vh;
+    text-center;
+    display:flex;
+    height:100%;
+
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    border-radius:5px;
+
+
+
+}
+
+    .Mont_Hero_Heading_h1{
+    font-size:1.8rem;
+    height:auto;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.Mont_Hero_Heading_p{
+    line-height:0.5rem;
+}
+
+@media screen and (max-width:600px) {
+
+.Mont_Hero_Heading_h1{
+    font-size:1rem;
+}
+
+
+.MontHero{
+max-weight:100vw;
+margin:0 auto;
+
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+min-height:30vh;
+
+
+
+
+
+}
+
+.Mont_Hero_Heading{
+
+    weight:100%;
+    padding-top:4.5vh;
+    padding-bottom:3vh;
+    text-center;
+    display:flex;
+    height:100%;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+
+
+
+}
+
+
+}

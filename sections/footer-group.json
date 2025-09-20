@@ -1,0 +1,145 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "t:sections.footer-group.name",
+  "sections": {
+    "footer-promotions": {
+      "type": "footer-promotions",
+      "blocks": {
+        "footer-promotions0": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.</p>",
+            "button_label": "Optional button",
+            "button_link": ""
+          }
+        },
+        "footer-promotions1": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.</p>",
+            "button_label": "Optional button",
+            "button_link": ""
+          }
+        },
+        "footer-promotions2": {
+          "type": "promotion",
+          "settings": {
+            "enable_image": true,
+            "image_mask": "none",
+            "image_width": 650,
+            "title": "Site-wide promotion",
+            "text": "<p>Use this section to promote content throughout every page of your site. Add images for further impact.</p>",
+            "button_label": "Optional button",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "footer-promotions0",
+        "footer-promotions1",
+        "footer-promotions2"
+      ],
+      "disabled": true,
+      "settings": {
+        "hide_homepage": false,
+        "align_text": "left"
+      }
+    },
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "custom_Y6a4YX": {
+          "type": "custom",
+          "settings": {
+            "show_footer_title": true,
+            "title": "Joe Aventure",
+            "text": "<p>35 Rue John-Savage Local 202, Bromont, QC, J2L 1C9<br/><br/>Mer-Ven, 9:30am - 5:30pm<br/>Sam-Dim, 9:30am - 5:00pm<br/>Lun-Mar, Fermé </p>",
+            "container_width": 25
+          }
+        },
+        "footer-2": {
+          "type": "newsletter",
+          "settings": {
+            "show_footer_title": true,
+            "title": "Soyez les premiers informés",
+            "richtext": "<p>Retrouvez-nous sur la route pour nos ventes d’hiver et d’été à Bromont, Laval et Tremblant. Restez connectés pour connaître nos dates de passage près de chez vous !</p>",
+            "container_width": 49
+          }
+        },
+        "custom_TJcLMN": {
+          "type": "custom",
+          "settings": {
+            "show_footer_title": true,
+            "title": "Carrière",
+            "text": "<p><a href=\"/pages/carriere\" title=\"Carrière\">Voir les offres d'emploi</a></p>",
+            "container_width": 20
+          }
+        },
+        "custom_TgBqJa": {
+          "type": "custom",
+          "disabled": true,
+          "settings": {
+            "show_footer_title": true,
+            "title": "Service à la clientèle",
+            "text": "<p><a href=\"/pages/contact\" title=\"Contact\">Contact</a></p><p><a href=\"/pages/faq-joe-aventure\" title=\"FAQ - Joe Aventure\">Politiques et FAQ</a></p><p>À propos</p>",
+            "container_width": 25
+          }
+        },
+        "menu_9a36kh": {
+          "type": "menu",
+          "disabled": true,
+          "settings": {
+            "show_footer_title": true,
+            "menu": "footer",
+            "container_width": 20
+          }
+        },
+        "footer-0": {
+          "type": "logo_social",
+          "settings": {
+            "desktop_logo_height": 20,
+            "container_width": 15
+          }
+        }
+      },
+      "block_order": [
+        "custom_Y6a4YX",
+        "footer-2",
+        "custom_TJcLMN",
+        "custom_TgBqJa",
+        "menu_9a36kh",
+        "footer-0"
+      ],
+      "settings": {
+        "show_locale_selector": true,
+        "show_currency_selector": true,
+        "show_currency_flags": true,
+        "show_payment_icons": true,
+        "colorize_payment_icons": true,
+        "show_copyright": true,
+        "copyright_text": ""
+      }
+    }
+  },
+  "order": [
+    "footer-promotions",
+    "footer"
+  ]
+}

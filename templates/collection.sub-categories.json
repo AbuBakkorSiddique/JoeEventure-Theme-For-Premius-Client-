@@ -1,0 +1,96 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "background_image_text_neXgtx": {
+      "type": "background-image-text",
+      "settings": {
+        "subtitle": "magasinez",
+        "title": "Femme",
+        "text": "",
+        "button_label": "",
+        "button_link": "",
+        "image": "shopify://shop_images/Miniature-Femmes-Plein-Air.png",
+        "layout": "left",
+        "height": 450,
+        "parallax": false,
+        "parallax_direction": "top",
+        "lazyload_images": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "disabled": true,
+      "settings": {
+        "collection_image_enable": true,
+        "collection_image_height": 350,
+        "parallax": false,
+        "parallax_direction": "top",
+        "enable_sidebar": true,
+        "collapsed": true,
+        "enable_color_swatches": false,
+        "enable_sort": false
+      }
+    },
+    "featured_collections_zkEEt7": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_TRMtkE": {
+          "type": "collection",
+          "settings": {
+            "collection": "femme-hauts",
+            "focal_point": "center center",
+            "size": "wide"
+          }
+        },
+        "collection_YVjHx4": {
+          "type": "collection",
+          "settings": {
+            "collection": "femme-bas",
+            "focal_point": "center center",
+            "size": "wide"
+          }
+        },
+        "collection_Pejec4": {
+          "type": "collection",
+          "settings": {
+            "collection": "femme-manteaux",
+            "focal_point": "20% 100%",
+            "size": "wide"
+          }
+        },
+        "collection_ybjynC": {
+          "type": "collection",
+          "settings": {
+            "collection": "femme-accessoires",
+            "focal_point": "center center",
+            "size": "wide"
+          }
+        }
+      },
+      "block_order": [
+        "collection_TRMtkE",
+        "collection_YVjHx4",
+        "collection_Pejec4",
+        "collection_ybjynC"
+      ],
+      "settings": {
+        "title": "",
+        "divider": false,
+        "enable_gutter": true
+      }
+    }
+  },
+  "order": [
+    "background_image_text_neXgtx",
+    "main-collection",
+    "featured_collections_zkEEt7"
+  ]
+}

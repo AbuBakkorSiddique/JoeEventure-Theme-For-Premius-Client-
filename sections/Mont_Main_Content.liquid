@@ -1,0 +1,274 @@
+{{ "Mont_Main_Content.css"|asset_url|stylesheet_tag }}
+
+
+
+<style>
+.Mont_ShopName_Image{
+   width:{{ section.settings.Mont_Dextop_Shop_range }}px;
+   height:{{ section.settings.Mont_Dextop_Shop_range }}px;
+  }
+.Mont_ShopName_Date{
+   width:{{ section.settings.Mont_Dextop_Date_range }}px;
+   height:{{ section.settings.Mont_Dextop_Date_range }}px;
+
+}
+
+.Mont_ShopName_Location{
+   width:{{ section.settings.Mont_Dextop_location_range }}px;
+   height:{{ section.settings.Mont_Dextop_location_range }}px;
+}
+
+@media screen and (max-width:600px) {
+
+.Mont_ShopName_Image{
+   width:{{ section.settings.Mont_Mobile_Shop_range }}px;
+   height:{{ section.settings.Mont_Mobile_Shop_range }}px;
+  }
+.Mont_ShopName_Date{
+   width:{{ section.settings.Mont_Mobile_Date_range }}px;
+   height:{{ section.settings.Mont_Mobile_Date_range }}px;
+
+}
+
+.Mont_ShopName_Location{
+   width:{{ section.settings.Mont_Mobile_location_range }}px;
+   height:{{ section.settings.Mont_Mobile_location_range }}px;
+}
+
+}
+
+
+
+    </style>
+
+<div class="Mont_Main_Content">
+
+
+    <div class="ImageDivParen">
+
+        <img {% if section.settings.LeftSide_image  %}  src="{{ section.settings.LeftSide_image|image_url }}" {% else %}  src="{{ "MontoImage.jpeg" |asset_url }}" {% endif %}  alt="Discount Event" class="ImageDivParen_Image">
+
+        </div>
+
+
+        <!---------- RIght side Area -------------->
+        <div class="RightSide_Content_Area "> 
+
+       <!------- SHop Name ------------> 
+        <div class="Mont_ShopName">
+<div class="Mont_ShopName_Image">
+            <img {% if section.settings.MOnt_Shop_Icon %} src="{{ section.settings.MOnt_Shop_Icon | image_url }}" {% else %} src="{{ "store.png" | asset_url }}" {% endif %}  alt="SHop" class=""/>  
+
+    </div>
+
+            <h1> {{section.settings.mont_Shop_Name }}  </h1>
+
+        </div>
+
+        <!-------- SHop Date -------->
+        <div class="Mont_SHopDate">
+
+     <div class="Mont_ShopName_Date">
+            <img {% if section.settings.Mont_Date_icon %} src="{{ section.settings.Mont_Date_icon | image_url }}" {% else %} src="{{ "store.png" | asset_url }}" {% endif %}  alt="SHop" class=""/>  
+
+    </div>
+          <div class="Mont_date_Text">
+              <h1> {{ section.settings.Mont_Date_1 }} </h1>
+               <h1> {{ section.settings.Mont_Date_2 }} </h1>
+                <h1> {{ section.settings.Mont_Date-3 }} </h1>
+                 <h1> {{ section.settings.Mont_Date_4 }} </h1>
+            </div>
+
+        </div>
+
+        <!----------  Location ------------->
+
+        <div class="Mont_SHopLOcation">
+
+       <div class="Mont_ShopName_Location">
+            <img {% if section.settings.Mont_Location_Icon %} src="{{ section.settings.Mont_Location_Icon | image_url }}" {% else %} src="{{ "store.png" | asset_url }}" {% endif %}  alt="SHop" class=""/>  
+
+    </div>
+
+
+            <h1> {{ section.settings.Mont_Shop_Location }} </h1>
+
+
+            </div>
+
+
+            <!------- Button --------->
+
+            <a href="{{ section.settings.Event_url }}" class="Mont_Button_link"> {{section.settings.Button_Text }}  </a>
+
+
+          
+        </div>
+
+</div>
+
+
+{% schema %}
+
+{
+"name": "Monto",
+"settings": [
+
+    {
+    
+    "type": "image_picker",
+    "id": "LeftSide_image",
+    "label": "Image"
+    
+    
+    },
+
+    {
+    "type": "image_picker",
+    "id": "MOnt_Shop_Icon",
+    "label": "Mont Shop Icon"
+    
+    },
+
+    {
+    "type": "image_picker",
+    "id": "Mont_Date_icon",
+    "label": "Mont Date Icon"
+    
+    },
+    {
+
+        "type":"image_picker",
+        "id": "Mont_Location_Icon",
+        "label": "Mont Location Icon"
+    
+    },
+
+
+    {
+    "type": "text",
+    "id": "mont_Shop_Name",
+    "label": "Mont Shop Name",
+    "default":"Mont-Tremblant"
+    
+    },
+    {
+    "type": "text",
+    "id": "Mont_Shop_Location",
+    "label": "Mont SHop Location ",
+    "default":" AX Hôtel – 860 Rue Lalonde, Mont-Tremblant"
+    
+    },
+    {
+    "type": "text",
+    "id": "Mont_Date_1",
+    "label": "Mont_date_1",
+    "default":"Friday, September 26: 1:00 PM – 8:00 PM"
+    
+    },
+    {
+    "type": "text",
+    "id": "Mont_Date_2",
+    "label": "Mont_Date_2",
+    "default":"Saturday, September 27: 9:30 AM – 5:00 PM"
+    
+    },
+    {
+    "type": "text",
+    "id": "Mont_Date-3",
+    "label": "MOnt_Date_3",
+    "default":"Sunday, September 28: 9:30 AM – 3:00 PM"
+    
+    },
+    {
+    "type": "text",
+    "id": "Mont_Date_4",
+    "label": "Mont_Date_4"
+    
+    },
+    {
+    "type": "text",
+    "id": "Button_Text",
+   "label": "Button Text",
+   "default":"Book Now"
+    
+    },
+    {
+    "type": "url",
+    "id": "Event_url",
+    "label": "Event Url",
+    "default":"/"
+    
+    
+    }
+    ,{
+    "type": "range",
+    "id": "Mont_Dextop_Shop_range",
+    "label": "Mont_Dextop_Shop_Range",
+    "min": 2,
+    "max": 200,
+    "step": 2,
+    "default":50
+    
+    
+    },
+    {
+    "type": "range",
+    "id": "Mont_Mobile_Shop_range",
+    "label": "Mont_Mobile_Shop_Range",
+    "min": 2,
+    "max": 200,
+    "step":2,
+    "default":30
+    
+    
+    }
+       ,{
+    "type": "range",
+    "id": "Mont_Dextop_Date_range",
+    "label": "Mont_Dextop_Date_Range",
+    "min": 2,
+    "max": 200,
+    "step": 2,
+    "default":50
+    
+    
+    },
+    {
+    "type": "range",
+    "id": "Mont_Mobile_Date_range",
+    "label": "Mont_Mobile_Date_Range",
+    "min": 2,
+    "max": 200,
+    "step":2,
+    "default":30
+    
+    
+    },   {
+    "type": "range",
+    "id": "Mont_Dextop_location_range",
+    "label": "Mont_Dextop_location_Range",
+    "min": 2,
+    "max": 200,
+    "step": 2,
+    "default":50
+    
+    
+    },
+    {
+    "type": "range",
+    "id": "Mont_Mobile_location_range",
+    "label": "Mont_Mobile_location_Range",
+    "min": 2,
+    "max": 200,
+    "step":2,
+    "default":30
+    
+    
+    },
+]
+
+
+}
+
+{% endschema %}

@@ -1,0 +1,18 @@
+{
+    "name":"Three Div Page",
+    "sections":{
+        "HeroSectoin":{
+            "type":"threeDivHero_Section"
+        },
+        "CountDown":{
+            "type":"threeDiv__CountDown"
+        },
+        "chooseYour_Citys":{
+            "type":"chooseYour_Citys"
+        },
+        "What_You_Expect":{
+            "type":"What_You_Expect"
+        }
+    },
+    "order":["HeroSectoin","CountDown","chooseYour_Citys","What_You_Expect"]
+}

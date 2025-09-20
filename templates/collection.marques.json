@@ -1,0 +1,71 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "featured_collections_wTw67P": {
+      "type": "featured-collections",
+      "blocks": {
+        "collection_8QJxXt": {
+          "type": "collection",
+          "settings": {
+            "collection": "auclair",
+            "focal_point": "center center",
+            "size": "square-small"
+          }
+        },
+        "collection_WNXVNU": {
+          "type": "collection",
+          "settings": {
+            "collection": "castelli",
+            "focal_point": "center center",
+            "size": "square-small"
+          }
+        },
+        "collection_YTq8Qd": {
+          "type": "collection",
+          "settings": {
+            "collection": "mammut",
+            "focal_point": "center center",
+            "size": "square-small"
+          }
+        }
+      },
+      "block_order": [
+        "collection_8QJxXt",
+        "collection_WNXVNU",
+        "collection_YTq8Qd"
+      ],
+      "settings": {
+        "title": "Magasigner par marques",
+        "divider": false,
+        "enable_gutter": true
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "disabled": true,
+      "settings": {
+        "collection_image_enable": true,
+        "collection_image_height": 350,
+        "parallax": false,
+        "parallax_direction": "top",
+        "enable_sidebar": true,
+        "collapsed": true,
+        "enable_color_swatches": false,
+        "enable_swatch_labels": true,
+        "enable_sort": false
+      }
+    }
+  },
+  "order": [
+    "featured_collections_wTw67P",
+    "main-collection"
+  ]
+}

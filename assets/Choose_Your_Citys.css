@@ -1,0 +1,189 @@
+.Choose_Your_Citys{
+    max-width:100vw;
+    margin:0 auto;
+    height:auto;
+
+
+}
+
+.Choose_Your_Citys_Heading{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    
+    padding-top:5vh;
+   
+    padding-bottom:5vh;
+   
+    width:100%;
+    height:auto;
+}
+
+.Choose_Your_Citys_Heading h5{
+    font-size:1.5rem;
+}
+
+.Choose_Your_Citys_Cart{
+
+    height:auto;
+    width:100%;
+    padding:5vh 3vw;
+
+   display: grid;   
+  grid-template-columns: repeat(3, 1fr); 
+  gap:2vw; 
+ margin-bottom:3vh;
+}
+
+.singleCart{
+    width:100%;
+    height:100%;
+    
+ box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    border:1px solid rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+    justify-content:start;
+    align-items:start;
+    text-align:center;
+    line-height:0.5;
+}
+
+.singleCart h5{
+
+    font-size:1.2rem;
+    padding-top:1vh;
+    padding-left:1vw;
+}
+.singleCart p{
+
+    font-size:1rem;
+    padding-top:1vh;
+    padding-left:1vw;
+    line-height:0.07rem;
+}
+.singleCart a {
+  font-size: 0.9rem;
+  background-color: black;
+  color: white;
+  text-align: center;
+
+  display: flex;
+  justify-content: center; /* horizontally center */
+  align-items: center;     /* vertically center */
+
+  width:auto;
+  padding:2vh 3vw;
+
+  min-height: 4vh;
+  text-decoration: none;
+  margin-bottom:2vh;
+  margin-left:1vw;
+}
+
+.ImageParentDiv{
+
+   width:100%;
+    aspect-ratio:16/10;
+    position:relative;
+    height:auto;
+    overflow:hidden;
+
+
+}
+
+.ImageParentDivChildDIv{
+    position:absolute;
+    height:100%;
+    width:100%;
+    inset:0;
+    
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+}
+
+
+@media screen and (max-width:600px)  {
+
+.Choose_Your_Citys_Cart{
+
+    height:auto;
+    width:100%;
+    padding:5vh 3vw;
+  
+   display: grid !important;   
+  grid-template-columns: 1fr !important; 
+  gap:2vw !important; 
+
+}
+.singleCart h5{
+
+    font-size:1rem;
+    padding-top:1vh;
+    padding-left:1.5vw;
+}
+.singleCart p{
+
+    font-size:0.8rem;
+    padding-top:1vh;
+    padding-left:1.5vw;
+    line-height:0.07rem;
+}
+.singleCart a {
+  font-size: 0.8rem;
+  background-color: black;
+  color: white;
+  text-align: center;
+
+  display: flex;
+  justify-content: center; /* horizontally center */
+  align-items: center;     /* vertically center */
+
+  width:auto;
+  padding:2vh 3vw;
+
+  min-height: 4vh;
+  text-decoration: none;
+  margin-bottom:2.3vh;
+  margin-left:1.5vw;
+}
+
+.Choose_Your_Citys_Heading{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:1.5rem;
+    padding-top:5vh;
+
+    padding-bottom:5vh;
+    width:100%;
+    height:auto;
+}
+    
+}
+
+
+@media screen (min-width:601px) and (max-width:890px){
+
+.Choose_Your_Citys_Cart{
+
+    height:auto;
+    width:100%;
+    padding:5vh 3vw;
+
+   display: grid !important;   
+  grid-template-columns:(2,2fr ) !important; 
+  gap:2vw !important; 
+
+}
+
+}
+
+
+@media screen and (min-width:1024px){
+    .Choose_Your_Citys_Heading h5{
+    font-size:2.5rem;
+}
+}

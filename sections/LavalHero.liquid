@@ -1,0 +1,123 @@
+
+
+<style>
+.AltHero {
+  max-width: 100vw;
+  margin: 0 auto;
+  min-height: 30vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding:2vh 2vw;
+ 
+}
+
+.Alt_Hero_Heading {
+  width: 100%;
+  padding-top: 3vh;
+  padding-bottom: 3vh;
+  display: flex;
+ 
+  height:100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  border-radius:5px;
+  {% if section.settings.Laval_Hero_Bg_Image !=blank %}
+  background-image:url("{{ section.settings.Laval_Hero_Bg_Image | image_url }}");
+  {% endif %}
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+}
+
+.Alt_Hero_Heading_h1 {
+  font-size: 1.8rem;
+  height: auto;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Alt_Hero_Heading_p {
+  line-height: 0.5rem;
+}
+
+@media screen and (max-width:600px) {
+  .Alt_Hero_Heading_h1 {
+    font-size: 1rem;
+  }
+
+.AltHero {
+  max-width: 100vw;
+  margin: 0 auto;
+  min-height: 30vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+}
+
+
+  .Alt_Hero_Heading {
+    width: 100%;
+    padding-top: 4vh;
+    padding-bottom: 3vh;
+    display: flex;
+    height:100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+</style>
+
+<div class="AltHero">
+
+    <!------ Heading ---------->
+    <div class="Alt_Hero_Heading">
+        <h1 class="Alt_Hero_Heading_h1"> {{ section.settings.AltHero_Title }} </h1>
+        <p class="Alt_Hero_Heading_p"> {{ section.settings.AltHero_SubText }} </p>
+    </div>
+
+</div>
+
+{% schema %}
+{
+  "name": "Alt Hero Section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Alt Hero Setting"
+    },
+    {
+      "type": "text",
+      "id": "AltHero_Title",
+      "label": "Alt Hero Title",
+      "default": "Alt Hero Title"
+    },
+    {
+      "type": "text",
+      "id": "AltHero_SubText",
+      "label": "Alt Hero Sub text",
+      "default": "40% to 70% off everything"
+    },
+    {
+    "type": "image_picker",
+    "id": "Laval_Hero_Bg_Image",
+    "label": "Laval Hero Bg Image"
+    
+    
+    }
+  ]
+}
+{% endschema %}

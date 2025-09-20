@@ -1,0 +1,19 @@
+{
+    "name":"Mont Page",
+    "sections":{
+        "MontHero":{
+            "type":"MontHero"
+        },
+        "Mont_CountDown":{
+            "type":"Mont_CountDown"
+        },
+        "Mont_Main_Content":{
+            "type":"Mont_Main_Content"
+        },
+        "What_You_Expect":{
+            "type":"What_You_Expect"
+        }
+
+    },
+    "order":["MontHero","Mont_CountDown","Mont_Main_Content","What_You_Expect"]
+}

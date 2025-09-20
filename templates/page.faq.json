@@ -1,0 +1,105 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "faq_zqt9xW": {
+      "type": "faq",
+      "blocks": {
+        "question_7nUEda": {
+          "type": "question",
+          "settings": {
+            "title": "Quels sont les délais de livraison ?",
+            "text": "<p>Nous expédions toutes les commandes depuis Bromont (Qc) dans un délai de 48 heures suivant l'achat. La livraison est gratuite pour toute commande de 200 $ ou plus.<br/><br/>Cependant, des frais supplémentaires peuvent s'appliquer pour certaines régions ou territoires éloignés en raison des coûts de transport.</p>"
+          }
+        },
+        "question_Dg6Gyd": {
+          "type": "question",
+          "settings": {
+            "title": "Politique de retour",
+            "text": "<p>Chez <strong>Joe Aventure</strong>, nous voulons que vous soyez entièrement satisfait de vos achats. Si un produit ne vous convient pas, deux options de retour s’offrent à vous :</p><ul><li>Vous disposez de <strong>14 jours suivant la réception</strong> de votre commande pour effectuer un retour.<br/></li><li>Les articles doivent être retournés dans leur état d’origine, non utilisés et avec les étiquettes.<br/></li><li>Deux options de retour sont possibles :<br/><br/><strong>1. Retour par vos propres moyens</strong> : vous utilisez le transporteur de votre choix (frais à votre charge).<br/><br/><strong>2. Retour avec étiquette prépayée de Joe Aventure</strong> : nous vous envoyons une étiquette, dont le coût sera <strong>déduit de votre remboursement</strong>.<br/><br/></li><li>Une fois le colis reçu et inspecté, le remboursement sera effectué sur votre mode de paiement initial, moins les frais d’expédition applicables.</li></ul>"
+          }
+        },
+        "question_rrxTYG": {
+          "type": "question",
+          "settings": {
+            "title": "Procédure retour",
+            "text": "<p>Pour initier un retour, veuillez écrire à <a><strong>info@adventurejoe.ca</strong></a> en indiquant :</p><ul><li>Votre <strong>numéro de commande</strong><br/></li><li>Le ou les articles que vous souhaitez retourner<br/></li><li>La <strong>raison du retour</strong><br/></li><li>Votre <strong>choix de méthode de retour</strong> :<br/>1. Retour par vos propres moyens<br/>2. Retour avec étiquette prépayée de Joe Aventure (frais déduits du remboursement)<br/></li></ul><p>Une fois votre demande reçue, nous vous confirmerons les étapes à suivre ainsi que l’adresse de retour ou l’envoi de votre étiquette prépayée.</p>"
+          }
+        },
+        "question_PWWhmM": {
+          "type": "question",
+          "settings": {
+            "title": "Prix et taxes",
+            "text": "<p>Tous nos prix sont affichés <strong>taxes incluses</strong>. Le montant que vous voyez est donc le prix final payé à la caisse (hors frais de livraison, le cas échéant).</p>"
+          }
+        },
+        "question_c9b7q8": {
+          "type": "question",
+          "settings": {
+            "title": "Comment garantissez-vous le meilleur prix ?",
+            "text": "<p>Chez <strong>Joe Aventure</strong>, nous offrons des escomptes variant de <strong>40 % à 75 % du prix de détail habituel</strong> sur tous nos produits. Cela nous permet de vous garantir les meilleurs prix du marché.</p><p>Si toutefois vous trouvez un produit identique à un prix inférieur ailleurs, nous nous engageons à <strong>égaler ce prix</strong>, sur présentation d’une preuve de disponibilité.</p>"
+          }
+        },
+        "question_eiggh6": {
+          "type": "question",
+          "settings": {
+            "title": "Qu'est-ce qu'un échantillon?",
+            "text": "<p>Un échantillon de vente est un produit <strong>neuf</strong>, garantit, avec ses étiquettes d'origine. Il a généralement été exposé en salle de montre pendant quelques semaines à des fins commerciales, souvent en vue de la vente en masse, et peut parfois être resté emballé.</p>"
+          }
+        },
+        "question_WEdKrT": {
+          "type": "question",
+          "settings": {
+            "title": "Où puis-je trouver vos ventes sur la route ?",
+            "text": "<p>Nous organisons de grandes ventes d’échantillons de début de saison à plusieurs endroits, dont <strong>Bromont</strong>, <strong>Laval</strong> et <strong>Tremblant</strong>. Ces événements se tiennent sous chapiteau, en entrepôt ou en salon et présentent des milliers de nouveaux arrivages d’échantillons de la saison. Restez à l'affût de nos annonces pour connaître les dates de nos ventes, qui ont lieu au printemps et à l'automne.</p>"
+          }
+        },
+        "question_GPj6eA": {
+          "type": "question",
+          "settings": {
+            "title": "Avez-vous une boutique physique ?",
+            "text": "<p>Oui, notre boutique à <strong>Bromont</strong> est ouverte depuis novembre <strong>2023</strong>, au cœur du village de Bromont. Vous y trouverez chaque saison des échantillons et des surplus d’inventaire des grandes marques de l’industrie du plein air. C'est l'endroit idéal pour acheter des produits haut de gamme à des prix avantageux, afin de mieux profiter de la saison.</p>"
+          }
+        },
+        "question_q66zPN": {
+          "type": "question",
+          "settings": {
+            "title": "Avez-vous des partenariats avec d'autres organisations ?",
+            "text": "<p>Oui, depuis nos débuts, nous avons collaboré avec plusieurs causes et organisations, telles qu'<strong>Architectes sans frontières</strong>, les <strong>Karavaniers du monde</strong>, et les groupes <strong>Scouts du Grand Montréal</strong>. Aujourd’hui, nous travaillons également avec des partenaires locaux comme le <strong>Parc des Sommets de Bromont</strong>, le <strong>Bromont Ultra</strong>, le <strong>Club de Trail de Bromont</strong> et le <strong>Centre Marguerite-Dubois</strong>. Ces partenariats reflètent notre engagement envers la communauté et notre contribution à son bien-être.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_7nUEda",
+        "question_Dg6Gyd",
+        "question_rrxTYG",
+        "question_PWWhmM",
+        "question_c9b7q8",
+        "question_eiggh6",
+        "question_WEdKrT",
+        "question_GPj6eA",
+        "question_q66zPN"
+      ],
+      "name": "t:sections.faq.presets.faq.name",
+      "settings": {
+        "title": "FAQ - Joe Aventure"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "faq_zqt9xW"
+  ]
+}

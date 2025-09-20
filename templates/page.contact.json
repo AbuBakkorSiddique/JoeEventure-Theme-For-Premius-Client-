@@ -1,0 +1,82 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "map_FWptbF": {
+      "type": "map",
+      "settings": {
+        "map_title": "Joe Aventure",
+        "address": "<p><a href=\"https://www.google.com/maps/place/Joe+Aventure/@45.3186302,-72.6527006,17z/data=!3m1!4b1!4m6!3m5!1s0x4cc9db9025ae3b5f:0xecab893ad3c05947!8m2!3d45.3186302!4d-72.6501257!16s%2Fg%2F11l5jtj32s?entry=ttu&g_ep=EgoyMDI1MDYxNi4wIKXMDSoASAFQAw%3D%3D\" target=\"_blank\" title=\"https://www.google.com/maps/place/Joe+Aventure/@45.3186302,-72.6527006,17z/data=!3m1!4b1!4m6!3m5!1s0x4cc9db9025ae3b5f:0xecab893ad3c05947!8m2!3d45.3186302!4d-72.6501257!16s%2Fg%2F11l5jtj32s?entry=ttu&g_ep=EgoyMDI1MDYxNi4wIKXMDSoASAFQAw%3D%3D\">35 Rue John-Savage Local 202, Bromont, QC J2L 1C9</a></p><p>Lundi et mardi : Fermé</p><p>Mercredi au vendredi : 9h30 à 17h30<br/><br/>Samedi et dimanche : 9h30 à 17h00</p><p>(450) 534-1674</p>",
+        "map_address": "Joe Aventure, 35 Rue John-Savage Local 202, Bromont, QC J2L 0A5",
+        "api_key": "",
+        "show_button": true,
+        "background_image": "shopify://shop_images/402863143_811957270939683_7330210626717637286_n.jpg",
+        "lazyload_images": true
+      }
+    },
+    "form": {
+      "type": "contact-form",
+      "settings": {
+        "title": "Vous avez une question, souhaitez organiser un événement ou devenir partenaire ?",
+        "text": "<p>Écrivez-nous ici ou sur <a href=\"https://www.facebook.com/profile.php?id=61557805042936\" target=\"_blank\" title=\"https://www.facebook.com/profile.php?id=61557805042936\">Facebook</a>.<br/><br/>Nous répondons généralement en moins de 48 heures. Merci de votre compréhension.</p>",
+        "show_phone": true,
+        "narrow_column": false
+      }
+    },
+    "newsletter_RGqz9X": {
+      "type": "newsletter",
+      "blocks": {
+        "title_edXA8j": {
+          "type": "title",
+          "settings": {
+            "title": "Soyez les premiers informés",
+            "heading_size": "h2"
+          }
+        },
+        "text_JJNriY": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Retrouvez-nous sur la route pour nos ventes d’hiver et d’été à Bromont, Laval et Tremblant. Restez connectés pour connaître nos dates de passage près de chez vous !</p>"
+          }
+        },
+        "form_Piw7Eq": {
+          "type": "form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title_edXA8j",
+        "text_JJNriY",
+        "form_Piw7Eq"
+      ],
+      "settings": {
+        "align_text": "center",
+        "image_width": "33",
+        "image_mask": "none",
+        "image_position": "right",
+        "color_background": "#f9f9f9",
+        "color_text": "#1c1d1d",
+        "top_padding": true,
+        "bottom_padding": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "map_FWptbF",
+    "form",
+    "newsletter_RGqz9X"
+  ]
+}

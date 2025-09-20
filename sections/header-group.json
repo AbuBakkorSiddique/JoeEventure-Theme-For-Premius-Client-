@@ -1,0 +1,193 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "t:sections.header-group.name",
+  "sections": {
+    "scrolling_text_Y6BFcM": {
+      "type": "scrolling-text",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "text": "Vente de fin de saison 13 au 17 août",
+        "link": "shopify://pages/vente-dechantillons",
+        "text_size": 20,
+        "text_spacing": true,
+        "direction": "left",
+        "speed": 300
+      }
+    },
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "disabled": true,
+      "settings": {
+        "announcement_text": "Tous nos prix incluent les taxes ‎️‍🔥",
+        "announcement_link": "",
+        "announcement_closable": false
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "megamenu_68XWDB": {
+          "type": "megamenu",
+          "settings": {
+            "menu_item": "Marques",
+            "promo_image_1": "shopify://shop_images/UP.jpg",
+            "promo_heading_1": "Découvrez UP",
+            "promo_text_1": "La marque de Joe Aventure",
+            "promo_url_1": "shopify://collections/up",
+            "promo_image_2": "shopify://shop_images/mammut-logo-black-and-white.png",
+            "promo_heading_2": "Explorez Mammut",
+            "promo_text_2": "Plusieurs articles en stock",
+            "promo_url_2": "shopify://collections/mammut"
+          }
+        },
+        "megamenu_XEVGp4": {
+          "type": "megamenu",
+          "settings": {
+            "menu_item": "Brands",
+            "promo_heading_1": "",
+            "promo_text_1": "",
+            "promo_url_1": "",
+            "promo_heading_2": "",
+            "promo_text_2": "",
+            "promo_url_2": ""
+          }
+        },
+        "megamenu_hQJzkR": {
+          "type": "megamenu",
+          "settings": {
+            "menu_item": "Femmes",
+            "promo_heading_1": "",
+            "promo_text_1": "",
+            "promo_url_1": "",
+            "promo_heading_2": "",
+            "promo_text_2": "",
+            "promo_url_2": ""
+          }
+        },
+        "megamenu_PfcHdY": {
+          "type": "megamenu",
+          "settings": {
+            "menu_item": "Women",
+            "promo_heading_1": "",
+            "promo_text_1": "",
+            "promo_url_1": "",
+            "promo_heading_2": "",
+            "promo_text_2": "",
+            "promo_url_2": ""
+          }
+        },
+        "megamenu_jLDM4Q": {
+          "type": "megamenu",
+          "settings": {
+            "menu_item": "Hommes",
+            "promo_heading_1": "",
+            "promo_text_1": "",
+            "promo_url_1": "",
+            "promo_heading_2": "",
+            "promo_text_2": "",
+            "promo_url_2": ""
+          }
+        },
+        "megamenu_DUQtCe": {
+          "type": "megamenu",
+          "settings": {
+            "menu_item": "Men",
+            "promo_heading_1": "",
+            "promo_text_1": "",
+            "promo_url_1": "",
+            "promo_heading_2": "",
+            "promo_text_2": "",
+            "promo_url_2": ""
+          }
+        },
+        "megamenu_UajfKh": {
+          "type": "megamenu",
+          "settings": {
+            "menu_item": "Équipements et activités",
+            "promo_heading_1": "",
+            "promo_text_1": "",
+            "promo_url_1": "",
+            "promo_heading_2": "",
+            "promo_text_2": "",
+            "promo_url_2": ""
+          }
+        },
+        "megamenu_WUVmiC": {
+          "type": "megamenu",
+          "settings": {
+            "menu_item": "Dernière chance",
+            "promo_heading_1": "",
+            "promo_text_1": "",
+            "promo_url_1": "",
+            "promo_heading_2": "",
+            "promo_text_2": "",
+            "promo_url_2": ""
+          }
+        },
+        "megamenu_KrHgDp": {
+          "type": "megamenu",
+          "settings": {
+            "menu_item": "Last Chance",
+            "promo_heading_1": "",
+            "promo_text_1": "",
+            "promo_url_1": "",
+            "promo_heading_2": "",
+            "promo_text_2": "",
+            "promo_url_2": ""
+          }
+        },
+        "megamenu_Uz97Mb": {
+          "type": "megamenu",
+          "settings": {
+            "menu_item": "Gear and Activities",
+            "promo_heading_1": "",
+            "promo_text_1": "",
+            "promo_url_1": "",
+            "promo_heading_2": "",
+            "promo_text_2": "",
+            "promo_url_2": ""
+          }
+        }
+      },
+      "block_order": [
+        "megamenu_68XWDB",
+        "megamenu_XEVGp4",
+        "megamenu_hQJzkR",
+        "megamenu_PfcHdY",
+        "megamenu_jLDM4Q",
+        "megamenu_DUQtCe",
+        "megamenu_UajfKh",
+        "megamenu_WUVmiC",
+        "megamenu_KrHgDp",
+        "megamenu_Uz97Mb"
+      ],
+      "settings": {
+        "logo": "shopify://shop_images/Screenshot_2024-11-26_at_10.40.21_AM.png",
+        "desktop_logo_width": 100,
+        "mobile_logo_width": 60,
+        "main_menu_link_list": "main-menu",
+        "hover_menu": true,
+        "main_menu_alignment": "left-center",
+        "header_sticky": false,
+        "sticky_index": false,
+        "sticky_collection": false,
+        "show_header_locale_selector": true
+      }
+    }
+  },
+  "order": [
+    "scrolling_text_Y6BFcM",
+    "announcement-bar",
+    "header"
+  ]
+}

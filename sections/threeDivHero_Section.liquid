@@ -1,0 +1,357 @@
+{{ "ThreeDotHeroSection.css"|asset_url| stylesheet_tag }}
+
+
+<style>
+
+    .ThreeDiv_Parent_Hero{
+    {% if  section.settings.ThreeDiv_Hero_BG  %}    
+    background-image: url('{{ section.settings.ThreeDiv_Hero_BG | image_url }}');
+
+
+    {% else %}
+  background-image: url('{{ "pexels-arina-krasnikova-5418899.jpg" |asset_url }}');
+    {% endif %}
+
+
+   aspect-ratio:{{ section.settings.ThreeDiv_Hero_BG_Range }};
+
+
+    }
+
+.ThreeDiv_Parent_Hero_ContentDiv{
+
+display:flex;
+flex-direction:column;
+justify-content:{{section.settings.justify_content}};
+align-items:{{ section.settings.align_items }};
+background-color:rgba(0,0,0,{{ section.settings.Opacity_Range }});
+
+}
+
+{% if section.settings.Button_text %}
+
+.threeDiv_Button{
+background-color:{{section.settings.Button_BG }};
+color:{{ section.settings.Button_Text_color }} ;
+padding-left:2vw;
+padding-right:2vw;
+padding-top:1vh;
+padding-bottom:1vh;
+}
+
+{% endif %}
+
+
+.title{
+
+font-size:{{ section.settings.TItle_FOnt_size_Dextop }}px;
+color:{{ section.settings.Title_Color }};
+
+line-height:{{ section.settings.Hero_Line_Spacing }}rem;
+
+}
+
+.subtitle{
+font-size:{{ section.settings.SubTItle_Font_size_Dextop }}px;
+color:{{ section.settings.subTItle_Heading }};
+line-height:{{ section.settings.Hero_Line_Spacing }}rem;
+}
+
+.paragraph{
+
+font-size:{{ section.settings.Paragraph_FOnt_Size_Dextop}}px;
+color:{{ section.settings.paragraph_Color }};
+line-height:{{ section.settings.Hero_Line_Spacing }}rem;
+}
+
+/*---------------------- Responsive ------------*/
+@media screen and (min-width:1024px){
+
+    .ThreeDiv_Parent_Hero{
+ aspect-ratio:{{ section.settings.ThreeDiv_Hero_BG_Range_Dextop }};
+    }
+  
+
+}
+
+
+@media screen and (max-width:650px){
+
+  {% if section.settings.Button_text %}
+
+.threeDiv_Button{
+background-color:{{section.settings.Button_BG }};
+color:{{ section.settings.Button_Text_color }} ;
+padding-left:2vw;
+padding-right:2vw;
+padding-top:1vh;
+padding-bottom:1vh;
+font-size:0.6rem;
+}
+
+{% endif %}
+
+.title{
+
+font-size:{{ section.settings.TItle_FOnt_size_Mobile }}px;
+color:{{ section.settings.Title_Color }};
+
+line-height:{{ section.settings.Hero_Line_Spacing }}rem;
+
+}
+
+.subtitle{
+font-size:{{ section.settings.SubTItle_Font_size_Mobile }}px;
+color:{{ section.settings.subTItle_Heading }};
+line-height:{{ section.settings.Hero_Line_Spacing }}rem;
+}
+
+.paragraph{
+
+font-size:{{ section.settings.paragraph_FOnt_Size_Mobile }}px;
+color:{{ section.settings.paragraph_Color }};
+line-height:{{ section.settings.Hero_Line_Spacing }}rem;
+}
+
+}
+
+    </style>
+
+<div class="ThreeDiv_Parent_Hero">
+
+<div class="ThreeDiv_Parent_Hero_ContentDiv">
+
+    <h1 class="title"> {% if section.settings.Title %}  {{ section.settings.Title }}  {% endif %} </h1>
+    <p class="subtitle"> {% if section.settings.SubTitle  %}  {% endif %} {{ section.settings.SubTitle }} </p>
+    <p class="paragraph"> {% if section.settings.Paragraph %} {% endif %}  {{ section.settings.Paragraph }} </p>
+   {% if section.settings.Button_text != blank  %} <a href="#Choose_Your_Citys" class="threeDiv_Button" >   {{ section.settings.Button_text }}   </a>  {% endif %} 
+
+</div>
+
+
+</div>
+
+
+{% schema %}
+
+{
+
+"name": "Three Div Hero",
+"settings": [
+    
+  {
+"type": "text",
+"id": "Title",
+"label": "Title"
+
+}  ,
+{
+
+"type": "text",
+"id": "SubTitle",
+"label": "Sub title"
+
+},
+{
+
+"type": "text",
+"id": "Paragraph",
+"label": "Paragraph"
+
+},
+    {
+    "type": "range",
+    "id": "Opacity_Range",
+    "label": "Background COlor Opacity",
+    "max": 4,
+    "min": 0.1,
+    "step": 0.1,
+    "default":0.2
+    
+    },
+    
+    
+    
+    
+    {
+"type": "header",
+"content":"Three Div Hero "
+
+},
+{
+
+"type": "image_picker",
+"id": "ThreeDiv_Hero_BG",
+"label": "Three Hero BG"
+
+},{
+"type": "range",
+"id": "Hero_Line_Spacing",
+"label": "Hero Line Spacing",
+"min":0.5,
+"max": 40,
+"step": 0.5,
+"default":2
+
+},
+
+{
+"type": "range",
+"id": "ThreeDiv_Hero_BG_Range",
+"label": "ThreeDiv Hero Bg Range Mobile  ",
+"min": 1, "max":16, "step": 1, "default":2
+
+},
+{
+"type": "range",
+"id": "ThreeDiv_Hero_BG_Range_Dextop",
+"label": "ThreeDiv Hero Bg Range Dextop   ",
+"min": 0.5, "max":20, "step": 0.5, "default":2.5
+
+},
+{
+      "type": "select",
+      "id": "justify_content",
+      "label": "Justify Content",
+      "default": "center",
+      "options": [
+        { "value": "flex-start", "label": "Start" },
+        { "value": "center", "label": "Center" },
+        { "value": "flex-end", "label": "End" },
+        { "value": "space-between", "label": "Space Between" },
+        { "value": "space-around", "label": "Space Around" }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "align_items",
+      "label": "Align Items",
+      "default": "center",
+      "options": [
+        { "value": "flex-start", "label": "Start" },
+        { "value": "center", "label": "Center" },
+        { "value": "flex-end", "label": "End" },
+        { "value": "stretch", "label": "Stretch" }
+      ]
+    },
+
+    {
+    "type": "color",
+    "id": "Title_Color",
+    "label": "Title Color",
+    "default":"#000000"
+    
+    
+    },
+    {
+    "type": "range",
+    "id": "TItle_FOnt_size_Dextop",
+    "label": "Title  Font Size  Dextop",
+    "min":2,
+    "max": 60,
+    "step": 2,
+    "default":8
+    
+    },
+   
+      {
+    "type": "range",
+    "id": "TItle_FOnt_size_Mobile",
+    "label": "Title  Font Size  Mobile",
+    "min":2,
+    "max": 60,
+    "step": 2,
+    "default":8
+    
+    },
+    {
+    "type": "color",
+    "id": "subTItle_Heading",
+    "label": "Sub TItle Color ",
+    "default":"#000000"
+    
+    },
+    {
+    "type": "range",
+    "id": "SubTItle_Font_size_Dextop",
+    "label": "Sub TItle Font Size Dextop",
+    "min": 0.5,
+    "max": 50,
+    "step": 0.5,
+    "default":2
+
+    
+    },
+    {
+    "type": "range",
+    "id": "SubTItle_Font_size_Mobile",
+    "label": "Sub TItle Font Size Mobile",
+    "min": 0.5,
+    "max": 50,
+    "step": 0.5,
+    "default":2
+
+    
+    }
+    
+    
+    ,{
+    
+    "type": "color",
+    "id": "paragraph_Color",
+    "label": "paragraph Color",
+    "default":"#000000"
+    
+    },
+    {
+    
+    "type": "range",
+    "id":"Paragraph_FOnt_Size_Dextop",
+    "label": "Paragraph Font Size Dextop",
+    "min": 0.5,
+    "max": 50,
+    "step": 0.5,
+    "default":2.5
+    
+    },
+      {
+    
+    "type": "range",
+    "id": "paragraph_FOnt_Size_Mobile",
+    "label": "Paragraph Font Size Mobile",
+    "min": 0.5,
+    "max": 40,
+    "step": 0.5,
+    "default":2
+    
+    },
+    {
+    "type": "color",
+    "id": "Button_BG",
+    "label": "Button Background",
+    "default":"#000000"
+    
+    },
+    {
+    "type": "color",
+    "id": "Button_Text_color",
+    "label": "Button Text Color",
+    "default":"#ffffff"
+    
+    },
+    {
+    "type": "text",
+    "id": "Button_text",
+    "label": "Button Text"
+    
+    
+    }
+
+
+
+
+]
+
+}
+
+{% endschema %}

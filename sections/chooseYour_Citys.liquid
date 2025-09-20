@@ -1,0 +1,246 @@
+{{ "Choose_Your_Citys.css"|asset_url|stylesheet_tag }}
+
+<style>
+
+    .Choose_Your_Citys{
+    background-color:{{section.settings.ParentDivCOlor}};
+    
+    }
+
+    .Choose_Your_Citys_Heading{
+    background-color:{{ section.settings.headingColorbg }} ;
+    
+    }
+
+    .Choose_Your_Citys_Cart{
+    background-color:{{section.settings.CartBG }};
+    
+    }
+
+    </style>
+
+
+<div class="Choose_Your_Citys" id="Choose_Your_Citys">
+<!------ Heading ---------->
+    <div class="Choose_Your_Citys_Heading ">
+        <h5> {{ section.settings.threeDIv_cart_heading }} </h5>
+
+        </div>
+
+  
+  
+  
+        <!--------- Cart ---------->
+<div class="Choose_Your_Citys_Cart">
+  <div class="singleCart">
+    <div class="ImageParentDiv">
+      <img {% if section.settings.ImageOne %}  src="{{ section.settings.ImageOne | image_url }}"  {% else %} src="{{ "pexels-arina-krasnikova-5418899.jpg" |asset_url }}"  {% endif %}alt="Image" class="ImageParentDivChildDIv">
+    </div>
+
+    <h5>{{ section.settings.Mont-Tremblant_Heading }} </h5>
+    <p> {{ section.settings.Mont-Tremblant_Date }} </p>
+    <p> {{section.settings.Mont-Tremblant_Place }} </p>
+    <p> {{ section.settings.Mont-Tremblant_TIme }} </p>
+    <a href="{{ section.settings.Mont-Tremblant_Url }}" class=""> View Event Details </a>
+</div>
+ <!-------------- 2 nd ---------------->
+
+   <div class="singleCart">
+    <div class="ImageParentDiv">
+      <img {% if section.settings.Laval_Image %}  src="{{ section.settings.Laval_Image | image_url }}"  {% else %} src="{{ "pexels-arina-krasnikova-5418899.jpg" |asset_url }}"  {% endif %}alt="Image" class="ImageParentDivChildDIv">
+    </div>
+
+    <h5>{{ section.settings.Laval_Heading }} </h5>
+    <p> {{ section.settings.Laval_Date }} </p>
+    <p> {{section.settings.Laval_Location }} </p>
+    <p> {{ section.settings.Laval_TIme }} </p>
+    <a href="{{ section.settings.Laval_Url }}" class=""> View Event Details </a>
+</div>
+
+<!-------------- 3rd ------------->
+
+  <div class="singleCart">
+    <div class="ImageParentDiv">
+      <img {% if section.settings.Bromont_Image  %}  src="{{ section.settings.Bromont_Image  | image_url }}"  {% else %} src="{{ "pexels-arina-krasnikova-5418899.jpg" |asset_url }}"  {% endif %}alt="Image" class="ImageParentDivChildDIv">
+    </div>
+
+    <h5>{{ section.settings.Bromont_Heading }} </h5>
+    <p> {{ section.settings.Bromont_Date }} </p>
+    <p> {{section.settings.Bromont_Location }} </p>
+    <p> {{ section.settings.Bromont_Time }} </p>
+    <a href="{{ section.settings.Bromont_url }}" class=""> View Event Details </a>
+</div>
+
+
+</div>
+
+   
+
+    </div>
+
+   
+
+
+{% schema %}
+
+{
+
+"name": "Three Div Carts ",
+"settings": [{
+"type": "header",
+"content": "Cart Dynamic content "
+
+},
+{
+"type": "text",
+"id": "threeDIv_cart_heading",
+"label": "Three Div Heading ",
+"default":"Choose Your City"
+
+},
+{
+"type":"image_picker",
+"id": "ImageOne",
+"label": "Image One "
+
+
+},
+{
+
+    "type":"color",
+    "id": "ParentDivCOlor",
+    "label": "Parent Div Bg",
+    "default":"#ffffff"
+
+},
+{
+"type": "color",
+"id": "headingColorbg",
+"label": "Heading Bg",
+"default":"#ffffff"
+
+},
+{
+"type": "color",
+"id": "CartBG",
+"label": "Cart Div BG",
+"default":"#ffffff"
+
+},
+{
+"type": "text",
+"id": "Mont-Tremblant_Heading",
+"label": "Mont-Tremblant_Heading ",
+"default":"Mont-Tremblant"
+
+},
+{
+"type": "text",
+"id": "Mont-Tremblant_Date",
+"label": "Mont-Tremblant Date",
+"default":"December 15-17, 2025"
+
+},
+{
+"type": "text",
+"id": "Mont-Tremblant_Place",
+"label": "Mont-Tremblant Place",
+"default":"Fairmont Tremblant"
+
+},
+{
+"type": "text",
+"id": "Mont-Tremblant_TIme",
+"label": "Mont-Tremblant TIme",
+"default":"10 AM - 6 PM"
+},{
+"type": "url",
+"id": "Mont-Tremblant_Url",
+"label": "Mont-Tremblant Url",
+"default":"/"
+
+},
+{
+"type":"image_picker",
+"id": "Laval_Image",
+"label": "Laval Image"
+
+},
+{
+"type": "text",
+"id": "Laval_Heading",
+"label": "Laval Heading",
+"default":"Laval"
+},{
+"type": "text",
+"id": "Laval_Date",
+"label": "Laval Date",
+"default":"December 20-22, 2025"
+
+},{
+
+"type": "text",
+"id": "Laval_Location",
+"label": "Laval Location",
+"default":"Sheraton Laval"
+},
+{
+"type": "text",
+"id": "Laval_TIme",
+"label": "Laval Time",
+"default":"9 AM - 7 PM"
+},
+{
+    "type": "url",
+    "id": "Laval_Url",
+    "label": "Laval_url",
+    "default":"/"
+},
+{
+"type": "image_picker",
+"id": "Bromont_Image",
+"label": "Bromont Image"
+
+},
+{
+"type": "text",
+"id": "Bromont_Heading",
+"label": "Bromont Heading",
+"default":"Bromont"
+
+},
+{
+"type": "text",
+"id": "Bromont_Date",
+"label": "Bromont Date",
+"default":"January 10-12, 2026"
+
+},{
+"type": "text",
+"id": "Bromont_Location",
+"label": "Bromont Location",
+"default":"Château Bromont"
+
+},
+{
+"type": "text",
+"id": "Bromont_Time",
+"label": "Bromont Time",
+"default":"10 AM - 5 PM"
+
+},
+{
+"type": "url",
+"id": "Bromont_url",
+"label": " Bromont Url",
+"default":"/"
+}
+
+
+
+
+]
+
+}
+
+{% endschema %}

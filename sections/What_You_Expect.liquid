@@ -1,0 +1,179 @@
+{{ "What_You_Expect.css" |asset_url|stylesheet_tag }}
+
+
+<style>
+.What_You_Expect{
+background-color:#F9FAFB ;
+
+}
+
+    </style>
+
+<div class="What_You_Expect">
+
+    <!-----Heading ----------->
+
+    <div class="What_You_Expect_Heading">
+     <h1> {{section.settings.Heading }} </h1>
+        </div>
+
+        <!----------Content ------------>
+<div class="What_You_Expect_Content">
+
+   <div class="What_You_Expect_Content_cart">
+     <span> {% render 'Running' %} </span>
+
+  
+    <h1 class="What_You_Expect_Content_cart_Heading">
+      {{ section.settings.Running_Gear_Heading }}
+        </h1>
+
+        <p class="What_You_Expect_Content_cart_Paragraph">
+       {{ section.settings.Running_Gear_Paragraph }}
+       </p>
+
+    </div>
+
+
+       <div class="What_You_Expect_Content_cart">
+     <span> {% render 'Winter' %} </span>
+
+  
+    <h1 class="What_You_Expect_Content_cart_Heading">
+      {{ section.settings.Winter_Collection_Heading }}
+        </h1>
+
+        <p class="What_You_Expect_Content_cart_Paragraph">
+       {{ section.settings.Winter_Collection_Paragraph }}
+       </p>
+
+    </div>
+
+
+       <div class="What_You_Expect_Content_cart">
+     <span> {% render 'Outdoor' %} </span>
+
+  
+    <h1 class="What_You_Expect_Content_cart_Heading">
+      {{ section.settings.Outdoor_Equipment_Heading }}
+        </h1>
+
+        <p class="What_You_Expect_Content_cart_Paragraph">
+       {{ section.settings.Outdoor_Equipment_Paragraph }}
+       </p>
+
+    </div>
+
+
+
+       <div class="What_You_Expect_Content_cart">
+     <span> {% render 'Cycle' %} </span>
+
+  
+    <h1 class="What_You_Expect_Content_cart_Heading">
+      {{ section.settings.Cycling_Gear_Heading }}
+        </h1>
+
+        <p class="What_You_Expect_Content_cart_Paragraph">
+       {{ section.settings.Cycling_Gear_Paragraph }}
+       </p>
+
+    </div>
+
+
+
+    <!------------- content finish ------------->
+</div>
+
+
+
+
+</div>
+
+
+{% schema %}
+{
+"name": "What You Expect",
+"settings": [{
+
+"type": "header",
+"content": "What You Expect For"
+
+
+},
+{
+"type": "text",
+"id": "Heading",
+"label": "Heading",
+"default":"What to Expect"
+
+},
+
+{
+"type": "text",
+"id": "Running_Gear_Heading",
+"label": "Running Gear Heading",
+"default":"Running Gear"
+},
+
+{
+"type": "text",
+"id": "Running_Gear_Paragraph",
+"label": " Running Gear Paragrap",
+"default":"Premium athletic wear and footwear"
+
+
+},
+
+{
+"type": "text",
+"id": "Winter_Collection_Heading",
+"label": "Winter Collection Heading",
+"default":"Winter Collection"
+
+},
+{
+"type": "text",
+"id": "Winter_Collection_Paragraph",
+"label": "Winter Collection Paragraph",
+"default":"Jackets, boots, and winter accessories"
+
+},
+{
+"type": "text",
+"id": "Outdoor_Equipment_Heading",
+"label": "Outdoor Equipment Heading",
+"default":"Outdoor Equipment"
+
+},{
+"type": "text",
+"id": "Outdoor_Equipment_Paragraph",
+"label": "Outdoor Equipment Paragraph",
+"default":"Hiking, camping, and adventure gear"
+
+},
+{
+"type": "text",
+"id": "Cycling_Gear_Heading",
+"label": "Cycling Gear Heading",
+"default":"Cycling Gear"
+
+},
+{
+"type": "text",
+"id": "Cycling_Gear_Paragraph",
+"label": "Cycling Gear Paragraph",
+"default":"Bikes, helmets, and cycling apparel"
+
+}
+
+
+
+
+
+]
+
+
+}
+
+{% endschema %}

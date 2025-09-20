@@ -1,0 +1,23 @@
+{
+"name":"Laval Page",
+"sections":{
+"LavalHero":{
+    "type":"LavalHero"
+},
+"Laval_countDown":{
+    "type":"Laval_countDown"
+},
+"Laval_Main_Content":{
+    "type":"Laval_Main_Content"
+},
+"What_You_Expect":{
+    "type":"What_You_Expect"
+}
+
+
+
+},
+"order":["LavalHero","Laval_countDown","Laval_Main_Content","What_You_Expect"]
+
+
+}

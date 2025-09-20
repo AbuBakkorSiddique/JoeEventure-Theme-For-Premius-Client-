@@ -1,0 +1,51 @@
+.threeDiv_CountDown_Parent{
+
+    max-width:100vw;
+    margin:0 auto;
+    height:auto;
+
+    padding-top:5vh;
+    padding-bottom:5vh;
+
+}
+
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 16px;             /* Tailwind gap-4 */
+
+  width: fit-content;    /* w-fit */
+  margin: 0 auto;        /* mx-auto */
+  padding: 16px;         /* p-4 */
+}
+
+.countdown-item {
+  text-align: center;
+}
+
+.label {
+  font-size: 0.875rem;   /* text-sm */
+  color: #4b5563;        /* text-gray-600 */
+}
+
+.number {
+  font-size: 1.5rem;     /* text-2xl */
+  font-weight: bold;
+  color: black;          /* text-black */
+}
+
+.separator {
+  font-size: 1.5rem;     /* text-2xl */
+  font-weight: bold;
+  color: black;
+}
+
+
+@media screen and (max-width:600px) {
+
+
+
+    
+}

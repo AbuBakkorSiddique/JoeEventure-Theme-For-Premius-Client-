@@ -1,0 +1,124 @@
+<style>
+
+
+    .BonmotHero {
+  max-width: 100vw;
+  margin: 0 auto;
+  min-height:30vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding:2vh 2vw;
+}
+
+.Bonmot_Hero_Heading {
+  width: 100%;
+  padding-top: 3vh;
+  padding-bottom: 3vh;
+  display: flex;
+  height:100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+{% if section.settings.Bonmot_Bg_Image !=blank %}
+
+background-image:url("{{ section.settings.Bonmot_Bg_Image | image_url }}");
+  {% endif %}
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+border-radius:5px;
+
+}
+
+.Bonmot_Hero_Heading_h1 {
+  font-size: 1.8rem;
+  height: auto;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.Bonmot_Hero_Heading_p {
+  line-height: 0.5rem;
+}
+
+@media screen and (max-width:600px) {
+  .Bonmot_Hero_Heading_h1 {
+    font-size: 1rem;
+  }
+    .BonmotHero {
+  max-width: 100vw;
+  margin: 0 auto;
+  min-height:20vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding:2vh 2vw;
+}
+  .Bonmot_Hero_Heading {
+    width: 100%;
+    padding-top: 4vh;
+    padding-bottom: 3vh;
+    display: flex;
+    height:100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+    </style>
+
+
+
+
+<style>
+</style>
+
+<div class="BonmotHero">
+
+  <!------ Heading ---------->
+  <div class="Bonmot_Hero_Heading">
+    <h1 class="Bonmot_Hero_Heading_h1"> {{ section.settings.Bonmot_Title }} </h1>
+    <p class="Bonmot_Hero_Heading_p"> {{ section.settings.Bonmot_SubText }} </p>
+  </div>
+
+</div>
+
+{% schema %}
+{
+  "name": "Bonmot Section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "Bonmot Setting"
+    },
+    {
+      "type": "text",
+      "id": "Bonmot_Title",
+      "label": "Bonmot Title",
+      "default": "Bonmot"
+    },
+    {
+      "type": "text",
+      "id": "Bonmot_SubText",
+      "label": "Bonmot Sub text",
+      "default": "40% to 70% off everything"
+    },
+    {
+    "type": "image_picker",
+    "id": "Bonmot_Bg_Image",
+    "label": "Bonbot Bg Image"
+    
+    }
+  ]
+}
+{% endschema %}
+

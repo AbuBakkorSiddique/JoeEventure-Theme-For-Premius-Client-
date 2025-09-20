@@ -1,0 +1,151 @@
+<div class="custom-countdown">
+  <div class="custom-countdown-item">
+    <div id="custom-days" class="custom-number">00</div>
+    <div class="custom-label">Days</div>
+  </div>
+  <div class="custom-separator">:</div>
+  <div class="custom-countdown-item">
+    <div id="custom-hours" class="custom-number">00</div>
+    <div class="custom-label">Hours</div>
+  </div>
+  <div class="custom-separator">:</div>
+  <div class="custom-countdown-item">
+    <div id="custom-minutes" class="custom-number">00</div>
+    <div class="custom-label">Minutes</div>
+  </div>
+  <div class="custom-separator">:</div>
+  <div class="custom-countdown-item">
+    <div id="custom-seconds" class="custom-number">00</div>
+    <div class="custom-label">Seconds</div>
+  </div>
+</div>
+
+<style>
+.custom-countdown {
+  max-width:100vw;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  font-family: sans-serif;
+  flex-wrap: nowrap;
+  padding: 10px 0;
+  margin: 4vh auto;
+}
+
+.custom-countdown-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.custom-number {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #111;
+  background: #f2f2f2;
+  padding: 10px 12px;
+  border-radius: 5px;
+  min-width: 50px;
+  text-align: center;
+}
+
+.custom-label {
+  font-size: 0.75rem;
+  color: #555;
+  margin-top: 3px;
+  text-transform: uppercase;
+}
+
+.custom-separator {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #111;
+  align-self: center;
+}
+
+/* Tablets */
+@media screen and (max-width: 768px) {
+  .custom-number {
+    font-size: 1.6rem;
+    padding: 8px 10px;
+    min-width: 45px;
+  }
+  .custom-label {
+    font-size: 0.7rem;
+  }
+  .custom-separator {
+    font-size: 1.6rem;
+  }
+}
+
+/* Small Mobile (320px - 480px) */
+@media screen and (max-width: 480px) {
+  .custom-countdown {
+    max-width:100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    font-family: sans-serif;
+    flex-wrap: nowrap;
+    padding: 10px 0;
+    margin: 3vh auto;
+  }
+  .custom-number {
+    font-size: 1rem;
+    padding: 6px 4px;
+    min-width: 35px;
+  }
+  .custom-label {
+    font-size: 0.5rem !important;
+  }
+  .custom-separator {
+    font-size: 1rem;
+  }
+}
+</style>
+
+{% schema %}
+{
+  "name": "Custom Inline Countdown",
+  "settings": [
+    {
+      "type": "text",
+      "id": "event_date",
+      "label": "Target Date (YYYY-MM-DDTHH:MM:SS)",
+      "default": "2025-12-31T23:59:59"
+    }
+  ]
+}
+{% endschema %}
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const targetDate = new Date('{{ section.settings.event_date }}').getTime();
+
+  function updateCustomCountdown() {
+    const now = new Date().getTime();
+    const diff = targetDate - now;
+
+    if (diff <= 0) {
+      document.querySelectorAll(".custom-number").forEach(el => el.textContent = "00");
+      return;
+    }
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+
+    document.getElementById("custom-days").textContent = String(days).padStart(2, "0");
+    document.getElementById("custom-hours").textContent = String(hours).padStart(2, "0");
+    document.getElementById("custom-minutes").textContent = String(minutes).padStart(2, "0");
+    document.getElementById("custom-seconds").textContent = String(seconds).padStart(2, "0");
+  }
+
+  updateCustomCountdown();
+  setInterval(updateCustomCountdown, 1000);
+});
+</script>

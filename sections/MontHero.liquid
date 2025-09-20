@@ -1,0 +1,80 @@
+{{ "MontHero.css"| asset_url |stylesheet_tag }}
+
+<style>
+
+.Mont_Hero_Heading{
+
+{% if section.settings.Mone_Bg_Image !=blank %}
+background-image:url("{{ section.settings.Mone_Bg_Image | image_url }}");
+
+    {% endif %}
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+}
+
+
+
+    </style>
+
+<div class="MontHero">
+
+
+    <!------ Heading ---------->
+    <div class="Mont_Hero_Heading">
+<h1 class="Mont_Hero_Heading_h1"> {{ section.settings.Mont-Tremblant_Title }} </h1>
+<p class="Mont_Hero_Heading_p">    {{ section.settings.Mont_SubText }} </p>
+    </div>
+
+</div>
+
+{% schema %}
+
+{
+"name": "Mont-Tremblant",
+"settings": [{
+"type": "header",
+"content": "Mont-Tremblant Setting"
+
+},
+{
+"type": "text",
+"id": "Mont-Tremblant_Title",
+"label": "Mont-Tremblant Title",
+"default":"Mont-Tremblant"
+
+
+},
+{
+  "type": "text",
+  "id": "Mont_SubText",
+  "label": "Mont Sub text",
+  "default":"40% to 70% off everything"
+
+
+},
+{
+
+"type": "image_picker",
+"id": "Mone_Bg_Image",
+"label": "Mont_Bg_Image"
+
+}
+
+
+
+
+
+]
+
+
+
+
+
+
+
+}
+
+
+{% endschema %}

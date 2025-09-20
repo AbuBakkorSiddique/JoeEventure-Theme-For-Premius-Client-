@@ -1,0 +1,20 @@
+{
+"name":"Bonmot Page",
+"sections":{
+  "BonmotHero":{
+    "type":"BonmotHero"
+  },
+  "Bonmot_CountDown":{
+    "type":"Bonmot_CountDown"
+  },
+  "Bonmot_Main_Content":{
+    "type":"Bonmot_Main_Content"
+  },
+  "What_You_Expect":{
+    "type":"What_You_Expect"
+  }
+},
+"order":["BonmotHero","Bonmot_CountDown","Bonmot_Main_Content","What_You_Expect"]
+
+
+}

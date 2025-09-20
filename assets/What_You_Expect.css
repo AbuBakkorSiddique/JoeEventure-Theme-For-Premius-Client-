@@ -1,0 +1,93 @@
+.What_You_Expect{
+max-width:100vw; 
+margin:0 auto;
+height:auto;
+display:flex;
+flex-direction:column;
+
+
+}
+
+
+.What_You_Expect_Heading{
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:100%;
+    height:auto;
+    padding:3vh 3vw;
+    text-align:center;
+   
+}
+
+.What_You_Expect_Heading h1{
+ font-size:2rem;
+}
+
+.What_You_Expect_Content{
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px; 
+  padding:2vh 2vw;
+    
+}
+.What_You_Expect_Content_cart{
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+}
+.What_You_Expect_Content_cart span{
+
+    
+    padding:8px ;
+    margin:2vh 2vw;
+  
+
+
+}
+
+.What_You_Expect_Content_cart_Heading{
+    font-size:1rem;
+    line-height:0.2rem;
+   
+}
+.What_You_Expect_Content_cart_Paragraph{
+font-size:0.9rem;
+line-height:1.2rem;
+}
+
+
+
+@media screen and (max-width:600px){
+
+    .What_You_Expect_Content{
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 10px; 
+  padding:2vh 2vw;
+    
+}
+
+.What_You_Expect_Heading h1{
+ font-size:1.2rem;
+}
+
+
+}
+
+
+@media screen and (min-width:601px) and (max-width:850px){
+    .What_You_Expect_Content{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px; 
+  padding:2vh 2vw;
+    
+}
+
+}

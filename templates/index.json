@@ -1,0 +1,278 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "countdown_apUq9H": {
+      "type": "countdown",
+      "blocks": {
+        "content_dJRA77": {
+          "type": "content",
+          "settings": {
+            "heading": "Vente d'échantillons",
+            "heading_size": "h2",
+            "text": "<p>Ne rate pas ça ! </p>",
+            "content_alignment": "left"
+          }
+        },
+        "timer_9aVDJU": {
+          "type": "timer",
+          "settings": {
+            "year": "2025",
+            "month": "08",
+            "day": "15",
+            "hour": "03",
+            "minute": "00",
+            "hide_timer": false,
+            "text": "<p>On est en vente ! </p>"
+          }
+        },
+        "button_kzLxbT": {
+          "type": "button",
+          "settings": {
+            "button_link": "",
+            "button": "Plus de détails",
+            "button_style": "solid"
+          }
+        }
+      },
+      "block_order": [
+        "content_dJRA77",
+        "timer_9aVDJU",
+        "button_kzLxbT"
+      ],
+      "disabled": true,
+      "name": "t:sections.countdown.presets.countdown.name",
+      "settings": {
+        "layout": "banner",
+        "full_width": false,
+        "text_color": "#000000",
+        "background_color": "#ffffff",
+        "background_image": "shopify://shop_images/VENTE_D_ECHANTILLONS_37cd76ca-17c3-4afc-9ebd-346f8e0bb68a.png",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "lazyload_images": true
+      }
+    },
+    "slideshow_HdX7Mm": {
+      "type": "slideshow",
+      "blocks": {
+        "image_CMjz8L": {
+          "type": "image",
+          "settings": {
+            "title": "Joe Aventure\nBoutique de plein-air",
+            "title_size": 51,
+            "subheading": "Nouveaux arrivages Hebdomadaires",
+            "link": "shopify://collections/all",
+            "link_text": "40% à 75% de rabais sur tout, en tout temps.",
+            "text_align": "vertical-center horizontal-center",
+            "image": "shopify://shop_images/PHOTOCAMPING.jpg",
+            "parallax_direction": "top",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_CMjz8L"
+      ],
+      "custom_css": [],
+      "settings": {
+        "section_height": "450px",
+        "mobile_height": "auto",
+        "parallax": false,
+        "style": "minimal",
+        "autoplay": false,
+        "autoplay_speed": 5,
+        "lazyload_images": false
+      }
+    },
+    "featured-collections": {
+      "type": "featured-collections",
+      "blocks": {
+        "1499789718857-2": {
+          "type": "collection",
+          "settings": {
+            "collection": "femmes",
+            "focal_point": "center center",
+            "size": "square-small"
+          }
+        },
+        "1499789718857-4": {
+          "type": "collection",
+          "settings": {
+            "collection": "hommes",
+            "focal_point": "center center",
+            "size": "square-small"
+          }
+        },
+        "collection_MLdhaX": {
+          "type": "collection",
+          "settings": {
+            "collection": "equipements",
+            "focal_point": "center center",
+            "size": "square-small"
+          }
+        },
+        "1499789718857-3": {
+          "type": "collection",
+          "settings": {
+            "collection": "chaussures",
+            "focal_point": "center center",
+            "size": "square-small"
+          }
+        }
+      },
+      "block_order": [
+        "1499789718857-2",
+        "1499789718857-4",
+        "collection_MLdhaX",
+        "1499789718857-3"
+      ],
+      "settings": {
+        "title": "La boutique vous propose, chaque saison, des échantillons et surplus d'inventaire des grandes marques de l'industrie du plein air.",
+        "divider": false,
+        "enable_gutter": true
+      }
+    },
+    "text_with_icons_rywakL": {
+      "type": "text-with-icons",
+      "blocks": {
+        "text_block_YDMa4n": {
+          "type": "text_block",
+          "settings": {
+            "icon": "package",
+            "title": "Commandes",
+            "text": "<p> Les commandes sont expédiées depuis Bromont dans les 48 heures suivant votre achat.</p>"
+          }
+        },
+        "text_block_66VyTf": {
+          "type": "text_block",
+          "settings": {
+            "icon": "truck",
+            "title": "Expédition",
+            "text": "<p>Profitez de l'expédition gratuite partout au Canada pour tout achat de 200 $ ou plus.</p>"
+          }
+        },
+        "text_block_DzAERn": {
+          "type": "text_block",
+          "settings": {
+            "icon": "calendar",
+            "title": "Retours",
+            "text": "<p>Vous pouvez retourner vos articles dans un délai de 14 jours suivant la réception de votre commande.</p>"
+          }
+        },
+        "text_block_4awcjh": {
+          "type": "text_block",
+          "settings": {
+            "icon": "shield",
+            "title": "Meilleurs prix",
+            "text": "<p>Tous nos prix incluent les taxes et varient entre 40 % et 75 % du prix de détail régulier, nous permettant de vous garantir le meilleur prix possible sur le marché !</p>"
+          }
+        },
+        "text_block_HnzFz3": {
+          "type": "text_block",
+          "settings": {
+            "icon": "sales-tag",
+            "title": "Ventes sur la route",
+            "text": "<p>Retrouvez-nous sur la route pour nos ventes d’hiver et d’été à Laval et Tremblant. Restez connectés pour connaître nos dates de passage près de chez vous !</p>"
+          }
+        },
+        "text_block_LqDqtW": {
+          "type": "text_block",
+          "settings": {
+            "icon": "store",
+            "title": "Notre boutique",
+            "text": "<p>La boutique Joe Aventure a vu le jour à l’été 2023, au cœur du village de Bromont, et propose une sélection de produits de qualité à des prix imbattables.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_YDMa4n",
+        "text_block_66VyTf",
+        "text_block_DzAERn",
+        "text_block_4awcjh",
+        "text_block_HnzFz3",
+        "text_block_LqDqtW"
+      ],
+      "settings": {
+        "title": "Joe Aventure, plus de 30 ans dans le monde du plein-air",
+        "align_text": "center",
+        "desktop_columns_per_row": 3,
+        "icon_color": "#000000",
+        "button_label": "En savoir plus",
+        "button_link": "shopify://pages/faq-joe-aventure",
+        "divider": false
+      }
+    },
+    "text_and_image_KEzUXU": {
+      "type": "text-and-image",
+      "settings": {
+        "image": "shopify://shop_images/od3.webp",
+        "image_mask": "rounded",
+        "image2": "shopify://shop_images/od.webp",
+        "image2_mask": "square",
+        "subtitle": "",
+        "title": "Qu'est-ce qu'un échantillon?",
+        "text": "<p>Un échantillon de vente est un produit neuf, garantit, avec ses étiquettes d'origine. <br/><br/>Il a généralement été exposé en salle de montre pendant quelques semaines à des fins commerciales, souvent en vue de la vente en masse, et peut parfois être resté emballé.</p>",
+        "button_label": "",
+        "button_link": "",
+        "button_style": "primary",
+        "align_text": "left",
+        "image_width": "66",
+        "layout": "left",
+        "divider": false,
+        "top_padding": false,
+        "bottom_padding": false,
+        "lazyload_images": false
+      }
+    },
+    "rich_text_APEKkN": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Cewkqk": {
+          "type": "heading",
+          "settings": {
+            "title": "Partenariats et engagement communautaire"
+          }
+        },
+        "text_9RdapE": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": false,
+            "text": "<p>Chaque année, nous collaborons avec des partenaires tels que le <a href=\"https://parcdessommets.com/\" target=\"_blank\" title=\"https://parcdessommets.com/\">Parc des Sommets de Bromont</a>, le <a href=\"https://bromontultra.com/\" target=\"_blank\" title=\"https://bromontultra.com/\">Bromont Ultra</a>, le <a href=\"https://www.clubdetraildebromont.com/\" target=\"_blank\" title=\"https://www.clubdetraildebromont.com/\">Club de Trail de Bromont </a>et le <a href=\"https://www.centremargueritedubois.com/\" target=\"_blank\" title=\"https://www.centremargueritedubois.com/\">Centre Marguerite-Dubois</a> pour renforcer notre engagement auprès de la communauté et contribuer activement à ses activités.</p>"
+          }
+        },
+        "page_z3LYhb": {
+          "type": "page",
+          "settings": {
+            "page_text": "homme"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Cewkqk",
+        "text_9RdapE",
+        "page_z3LYhb"
+      ],
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "countdown_apUq9H",
+    "slideshow_HdX7Mm",
+    "featured-collections",
+    "text_with_icons_rywakL",
+    "text_and_image_KEzUXU",
+    "rich_text_APEKkN"
+  ]
+}

@@ -1,0 +1,227 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {}
+    },
+    "rich_text_WMYgt9": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_hKdFfV": {
+          "type": "heading",
+          "settings": {
+            "title": "🏷️ Ventes d’échantillons"
+          }
+        },
+        "heading_XVHr97": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Du 13 au 17 août"
+          }
+        },
+        "text_kL4c8X": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Ne manquez pas notre MÉGA vente de fin de saison à la boutique Joe Aventure de Bromont ! Profitez de 25 % à 50 % de rabais supplémentaires sur toutes les collections d’été, incluant vêtements, chaussures et équipements de plein air.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hKdFfV",
+        "heading_XVHr97",
+        "text_kL4c8X"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "countdown_ga3UdX": {
+      "type": "countdown",
+      "blocks": {
+        "content_raHzbc": {
+          "type": "content",
+          "settings": {
+            "heading": "Prochaine vente",
+            "heading_size": "h3",
+            "text": "<p>À Tremblant dans</p>",
+            "content_alignment": "right"
+          }
+        },
+        "timer_6fUFTr": {
+          "type": "timer",
+          "settings": {
+            "year": "2025",
+            "month": "10",
+            "day": "17",
+            "hour": "11",
+            "minute": "59",
+            "hide_timer": false,
+            "text": "<p>La vente est en cours ! </p>"
+          }
+        }
+      },
+      "block_order": [
+        "content_raHzbc",
+        "timer_6fUFTr"
+      ],
+      "name": "t:sections.countdown.presets.countdown.name",
+      "settings": {
+        "layout": "banner",
+        "full_width": false,
+        "text_color": "#000000",
+        "background_color": "#ffffff",
+        "background_image": "shopify://shop_images/minimalist-background-of-majestic-mountains-under-a-soft-cloudy-sky-with-a-pale-desaturated-color-palette-and-a-light-white-overlay-effect-creating-a-clean-airy-and-modern-look-the-sc.png",
+        "overlay_color": "#000000",
+        "overlay_opacity": 16,
+        "lazyload_images": true
+      }
+    },
+    "rich_text_GfPxNP": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_6h6G3Y": {
+          "type": "heading",
+          "settings": {
+            "title": ""
+          }
+        },
+        "text_yPQDJr": {
+          "type": "text",
+          "settings": {
+            "enlarge_text": true,
+            "text": "<p>Chaque saison, Joe Aventure organise de grandes ventes d’échantillons de vêtements et d’équipements de plein air à prix réduits. Ces événements très attendus ont lieu sous chapiteau, en boutique ou en salle, notamment à <strong>Bromont</strong>, <strong>Laval</strong>, <strong>Tremblant</strong>, <strong>Lac-Beauport</strong> et <strong>Montréal</strong>.</p><p>Vous y trouverez des <strong>milliers d’échantillons de la saison en cours</strong>, incluant des nouveautés, des items exclusifs et des produits souvent introuvables en ligne. C’est l’occasion idéale pour faire le plein d’équipement de plein air, de voyage ou de sport, à des <strong>rabais de 40 à 75 %</strong>.</p><p>Nos ventes ont lieu principalement <strong>au printemps et à l’automne</strong>, mais certains événements ont aussi lieu en été et en hiver. Restez à l'affût de nos annonces pour ne rien manquer !</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_6h6G3Y",
+        "text_yPQDJr"
+      ],
+      "name": "t:sections.rich-text.presets.rich_text.name",
+      "settings": {
+        "align_text": "center",
+        "narrow_column": true,
+        "divider": false
+      }
+    },
+    "countdown_MnNKW9": {
+      "type": "countdown",
+      "blocks": {
+        "content_LWdYkQ": {
+          "type": "content",
+          "settings": {
+            "heading": "Prochaine vente",
+            "heading_size": "h2",
+            "text": "<p>À Bromont</p>",
+            "content_alignment": "left"
+          }
+        },
+        "timer_pbtnYz": {
+          "type": "timer",
+          "settings": {
+            "year": "2025",
+            "month": "08",
+            "day": "15",
+            "hour": "03",
+            "minute": "00",
+            "hide_timer": false,
+            "text": ""
+          }
+        },
+        "button_P3NmAX": {
+          "type": "button",
+          "settings": {
+            "button_link": "",
+            "button": "Obtenir un avant-goût",
+            "button_style": "solid"
+          }
+        }
+      },
+      "block_order": [
+        "content_LWdYkQ",
+        "timer_pbtnYz",
+        "button_P3NmAX"
+      ],
+      "disabled": true,
+      "name": "t:sections.countdown.presets.countdown.name",
+      "settings": {
+        "layout": "banner",
+        "full_width": false,
+        "text_color": "#000000",
+        "background_color": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "lazyload_images": true
+      }
+    },
+    "logo_list_rYTeAL": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_image_6PEYqY": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Copie_de_Vente_FW_202425_10.png",
+            "link": ""
+          }
+        },
+        "logo_image_gEQbzU": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Copie_de_Vente_FW_202425_2a59dc47-9ce2-4f3a-a2df-91ff2e44bb41.png",
+            "link": ""
+          }
+        },
+        "logo_image_BAAr7T": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Copie_de_Vente_FW_202425_1_8a01a415-c7dd-4b0a-9f46-bac421999cb3.png",
+            "link": ""
+          }
+        },
+        "logo_image_X37bp4": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Copie_de_Vente_FW_202425_2.png",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_6PEYqY",
+        "logo_image_gEQbzU",
+        "logo_image_BAAr7T",
+        "logo_image_X37bp4"
+      ],
+      "name": "t:sections.logo-list.presets.logo_list.name",
+      "settings": {
+        "title": "",
+        "logo_opacity": 76,
+        "divider": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_WMYgt9",
+    "countdown_ga3UdX",
+    "rich_text_GfPxNP",
+    "countdown_MnNKW9",
+    "logo_list_rYTeAL"
+  ]
+}

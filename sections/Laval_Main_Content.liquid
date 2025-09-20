@@ -1,0 +1,415 @@
+<div class="Alt_Main_Content">
+
+  <div class="Alt_ImageDivParent">
+    <img 
+      {% if section.settings.LeftSide_image  %}  
+        src="{{ section.settings.LeftSide_image | image_url }}" 
+      {% else %}  
+        src="{{ "MontoImage.jpeg" | asset_url }}" 
+      {% endif %}  
+      alt="Discount Event" 
+      class="Alt_ImageDivParent_Image">
+  </div>
+
+  <!---------- Right side Area -------------->
+  <div class="Alt_RightSide_Content_Area"> 
+
+    <!------- Shop Name ------------> 
+    <div class="Alt_ShopName">
+      <div class="Alt_ShopName_Image">
+        <img 
+          {% if section.settings.MOnt_Shop_Icon %} 
+            src="{{ section.settings.MOnt_Shop_Icon | image_url }}" 
+          {% else %} 
+            src="{{ "store.png" | asset_url }}" 
+          {% endif %}  
+          alt="Shop" 
+        />  
+      </div>
+      <h1>{{ section.settings.mont_Shop_Name }}</h1>
+    </div>
+
+    <!-------- Shop Date -------->
+    <div class="Alt_ShopDate">
+      <div class="Alt_ShopName_Date">
+        <img 
+          {% if section.settings.Mont_Date_icon %} 
+            src="{{ section.settings.Mont_Date_icon | image_url }}" 
+          {% else %} 
+            src="{{ "store.png" | asset_url }}" 
+          {% endif %}  
+          alt="Date" 
+        />  
+      </div>
+      <div class="Alt_Date_Text">
+        <h1>{{ section.settings.Mont_Date_1 }}</h1>
+        <h1>{{ section.settings.Mont_Date_2 }}</h1>
+        <h1>{{ section.settings.Mont_Date_3 }}</h1>
+        <h1>{{ section.settings.Mont_Date_4 }}</h1>
+      </div>
+    </div>
+
+    <!---------- Location ------------->
+    <div class="Alt_ShopLocation">
+      <div class="Alt_ShopName_Location">
+        <img 
+          {% if section.settings.Mont_Location_Icon %} 
+            src="{{ section.settings.Mont_Location_Icon | image_url }}" 
+          {% else %} 
+            src="{{ "store.png" | asset_url }}" 
+          {% endif %}  
+          alt="Location" 
+        />  
+      </div>
+      <h1>{{ section.settings.Mont_Shop_Location }}</h1>
+    </div>
+
+    <!------- Button --------->
+    <a href="{{ section.settings.Event_url }}" class="Alt_Button_link"> 
+      {{ section.settings.Button_Text }}  
+    </a>
+
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Alt Main Content",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "LeftSide_image",
+      "label": "Image"
+    },
+    {
+      "type": "image_picker",
+      "id": "MOnt_Shop_Icon",
+      "label": "Shop Icon"
+    },
+    {
+      "type": "image_picker",
+      "id": "Mont_Date_icon",
+      "label": "Date Icon"
+    },
+    {
+      "type": "image_picker",
+      "id": "Mont_Location_Icon",
+      "label": "Location Icon"
+    },
+    {
+      "type": "text",
+      "id": "mont_Shop_Name",
+      "label": "Shop Name",
+      "default": "Mont-Tremblant"
+    },
+    {
+      "type": "text",
+      "id": "Mont_Shop_Location",
+      "label": "Shop Location",
+      "default": "AX Hôtel – 860 Rue Lalonde, Mont-Tremblant"
+    },
+    {
+      "type": "text",
+      "id": "Mont_Date_1",
+      "label": "Date 1",
+      "default": "Friday, September 26: 1:00 PM – 8:00 PM"
+    },
+    {
+      "type": "text",
+      "id": "Mont_Date_2",
+      "label": "Date 2",
+      "default": "Saturday, September 27: 9:30 AM – 5:00 PM"
+    },
+    {
+      "type": "text",
+      "id": "Mont_Date_3",
+      "label": "Date 3",
+      "default": "Sunday, September 28: 9:30 AM – 3:00 PM"
+    },
+    {
+      "type": "text",
+      "id": "Mont_Date_4",
+      "label": "Date 4"
+    },
+    {
+      "type": "text",
+      "id": "Button_Text",
+      "label": "Button Text",
+      "default": "Book Now"
+    },
+    {
+      "type": "url",
+      "id": "Event_url",
+      "label": "Event Url",
+      "default": "/"
+    },
+
+    {
+      "type": "range",
+      "id": "Laval_Shop_Dextop_range",
+      "label": "Laval Shop Desktop Range",
+      "min": 2,
+      "max": 200,
+      "step": 2,
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "Laval_Shop_Mobile_range",
+      "label": "Laval Shop Mobile Range",
+      "min": 2,
+      "max": 200,
+      "step": 2,
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "Laval_Date_Dextop_range",
+      "label": "Laval Date Desktop Range",
+      "min": 2,
+      "max": 200,
+      "step": 2,
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "Laval_Date_Mobile_range",
+      "label": "Laval Date Mobile Range",
+      "min": 2,
+      "max": 200,
+      "step": 2,
+      "default": 30
+    },
+    {
+      "type": "range",
+      "id": "Laval_Location_Dextop_range",
+      "label": "Laval Location Desktop Range",
+      "min": 2,
+      "max": 200,
+      "step": 2,
+      "default": 50
+    },
+    {
+      "type": "range",
+      "id": "Laval_Location_Mobile_range",
+      "label": "Laval Location Mobile Range",
+      "min": 2,
+      "max": 200,
+      "step": 2,
+      "default": 30
+    }
+  ]
+}
+{% endschema %}
+
+
+<style>
+.Alt_Main_Content {
+  max-width:100vw;
+  margin:3vh auto;
+  display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+  gap:10px; 
+  padding:2vh 2vw;
+}
+
+.Alt_ImageDivParent {
+  width:100%;
+  height:100%;
+  aspect-ratio:1/1;
+  position:relative;
+}
+
+.Alt_ImageDivParent_Image {
+  width:100%;
+  height:100%;
+  position:absolute;
+  inset:0;
+  object-fit:cover;
+}
+
+.Alt_RightSide_Content_Area {
+
+  padding:2vh 2vw;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.Alt_ShopName,
+.Alt_ShopDate,
+.Alt_ShopLocation {
+  display:flex;
+  flex-direction:row;
+  gap:2vw;
+  align-items:center;
+  width:100%;
+
+  padding:8px;
+}
+
+.Alt_ShopName_Image {
+  width:{{ section.settings.Laval_Shop_Dextop_range }}px;
+  height:{{ section.settings.Laval_Shop_Dextop_range }}px;
+}
+
+.Alt_ShopName_Date {
+  width:{{ section.settings.Laval_Date_Dextop_range }}px;
+  height:{{ section.settings.Laval_Date_Dextop_range }}px;
+}
+
+.Alt_ShopName_Location {
+  width:{{ section.settings.Laval_Location_Dextop_range }}px;
+  height:{{ section.settings.Laval_Location_Dextop_range }}px;
+}
+
+.Alt_ShopName_Image img,
+.Alt_ShopName_Date img,
+.Alt_ShopName_Location img {
+  height:100%;
+  width:100%;
+  object-fit:cover;
+}
+
+.Alt_Button_link {
+  padding:2vh 3vw;
+  width:15vw;
+  background-color:black;
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.Alt_Button_link:hover {
+  color:white;
+}
+
+.Alt_Date_Text h1 {
+  font-size:1rem;
+  line-height:1.2rem; 
+  font-weight:200;  
+}
+
+.Alt_ShopName h1 {
+  font-size:1.5rem;
+}
+
+.Alt_ShopLocation h1 {
+  font-size:1rem;
+}
+
+/* Responsive */
+@media screen and (min-width:751px)  and  (max-width:1023px) {
+
+
+.Alt_ShopName,
+.Alt_ShopDate,
+.Alt_ShopLocation {
+  display:flex;
+  flex-direction:row;
+  gap:3.5vw;
+  align-items:center;
+  width:100%;
+
+  padding:8px;
+}
+  .Alt_Main_Content {
+    grid-template-columns:1fr 1fr;
+  }
+
+  .Alt_ShopName_Image {
+    width:{{ section.settings.Laval_Shop_Mobile_range }}px;
+    height:{{ section.settings.Laval_Shop_Mobile_range }}px;
+  }
+
+  .Alt_ShopName_Date {
+    width:{{ section.settings.Laval_Date_Mobile_range }}px;
+    height:{{ section.settings.Laval_Date_Mobile_range }}px;
+  }
+
+  .Alt_ShopName_Location {
+    width:{{ section.settings.Laval_Location_Mobile_range }}px;
+    height:{{ section.settings.Laval_Location_Mobile_range }}px;
+  }
+
+  .Alt_ShopName h1 { font-size:1.1rem; }
+  .Alt_Date_Text h1 {
+    
+    font-size:0.8rem;
+   
+  
+  
+  }
+  .Alt_ShopLocation h1 { font-size:0.8rem; }
+
+.Alt_Button_link {
+  padding:1vh 2vw;
+  width:15vw;
+  background-color:black;
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+
+}
+
+
+@media  screen and (max-width:750px) {
+.Alt_ShopName,
+.Alt_ShopDate,
+.Alt_ShopLocation {
+  display:flex;
+  flex-direction:row;
+  gap:3.5vw;
+  align-items:center;
+  width:100%;
+
+  padding:8px;
+}
+
+
+  .Alt_Main_Content {
+    grid-template-columns: 1fr;
+  }
+
+  .Alt_ShopName_Image {
+    width:{{ section.settings.Laval_Shop_Mobile_range }}px;
+    height:{{ section.settings.Laval_Shop_Mobile_range }}px;
+  }
+
+  .Alt_ShopName_Date {
+    width:{{ section.settings.Laval_Date_Mobile_range }}px;
+    height:{{ section.settings.Laval_Date_Mobile_range }}px;
+  }
+
+  .Alt_ShopName_Location {
+    width:{{ section.settings.Laval_Location_Mobile_range }}px;
+    height:{{ section.settings.Laval_Location_Mobile_range }}px;
+  }
+
+  .Alt_ShopName h1 { font-size:1.1rem; }
+  .Alt_Date_Text h1 {
+    
+    font-size:0.6rem;
+    line-height:0.9rem;
+  
+  
+  }
+  .Alt_ShopLocation h1 { font-size:0.6rem; }
+
+.Alt_Button_link {
+  padding:1vh 2.3vw;
+  width:35vw;
+  background-color:black;
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:0.9rem;
+}
+}
+</style>
